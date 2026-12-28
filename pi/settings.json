@@ -1,0 +1,47 @@
+{
+    "pi": "PI1",
+    "simulated": true,
+    "gpio": true,
+    "simulator_port": 8770,
+
+    "players": ["Ana", "Marko", "Sara", "Luka"],
+
+    "mqtt": {
+        "host": "localhost",
+        "port": 1883,
+        "topic": "kviz",
+        "batch_size": 10,
+        "batch_period": 2
+    },
+
+    "quiz": {
+        "questions_file": "questions.json",
+        "questions_per_game": 5,
+        "signal_delay": [0.5, 2],
+        "buzz_limit": 10,
+        "answer_limit": 10,
+        "pause": 3,
+        "points_correct": 10,
+        "points_speed": 10,
+        "points_wrong": 5
+    },
+
+    "components": {
+        "DUGME1": {"pin": 22, "period": 0.01, "debounce": 0.1, "log": true},
+        "DUGME2": {"pin": 23, "period": 0.01, "debounce": 0.1, "log": true},
+        "DUGME3": {"pin": 24, "period": 0.01, "debounce": 0.1, "log": true},
+        "DUGME4": {"pin": 25, "period": 0.01, "debounce": 0.1, "log": true},
+        "IR": {
+            "pin": 17,
+            "period": 0.1,
+            "threshold_us": 1000,
+            "keys": {"1": "A", "2": "B", "3": "C", "4": "D"},
+            "log": true
+        },
+        "LCD": {"address": "0x27", "period": 0.2, "log": true},
+        "BUZZER": {"pin": 18, "period": 0.1, "log": true},
+        "BRGB": {"pins": [12, 13, 19], "period": 0.2, "log": true},
+        "KVIZ": {"log": true},
+        "MQTT": {"log": true}
+    }
+}
