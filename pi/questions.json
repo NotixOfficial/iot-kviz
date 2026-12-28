@@ -1,0 +1,182 @@
+[
+    {
+        "kategorija": "Geografija",
+        "pitanje": "Koji je glavni grad Australije?",
+        "odgovori": {"A": "Sidnej", "B": "Kanbera", "C": "Melburn", "D": "Pert"},
+        "tacan": "B"
+    },
+    {
+        "kategorija": "Geografija",
+        "pitanje": "Koja je najduža reka u Evropi?",
+        "odgovori": {"A": "Dunav", "B": "Rajna", "C": "Dnjepar", "D": "Volga"},
+        "tacan": "D"
+    },
+    {
+        "kategorija": "Geografija",
+        "pitanje": "Koji okean je najveći?",
+        "odgovori": {"A": "Tihi", "B": "Atlantski", "C": "Indijski", "D": "Arktički"},
+        "tacan": "A"
+    },
+    {
+        "kategorija": "Geografija",
+        "pitanje": "Koja država ima najveću površinu?",
+        "odgovori": {"A": "Kanada", "B": "Kina", "C": "Rusija", "D": "SAD"},
+        "tacan": "C"
+    },
+    {
+        "kategorija": "Geografija",
+        "pitanje": "Koji je glavni grad Kanade?",
+        "odgovori": {"A": "Toronto", "B": "Otava", "C": "Montreal", "D": "Vankuver"},
+        "tacan": "B"
+    },
+    {
+        "kategorija": "Istorija",
+        "pitanje": "Koje godine je počeo Prvi svetski rat?",
+        "odgovori": {"A": "1912", "B": "1914", "C": "1918", "D": "1939"},
+        "tacan": "B"
+    },
+    {
+        "kategorija": "Istorija",
+        "pitanje": "Koje godine je pao Berlinski zid?",
+        "odgovori": {"A": "1985", "B": "1987", "C": "1991", "D": "1989"},
+        "tacan": "D"
+    },
+    {
+        "kategorija": "Istorija",
+        "pitanje": "Ko je bio prvi predsednik SAD?",
+        "odgovori": {"A": "Vašington", "B": "Linkoln", "C": "Džeferson", "D": "Adams"},
+        "tacan": "A"
+    },
+    {
+        "kategorija": "Istorija",
+        "pitanje": "Ko je bio vođa Prvog srpskog ustanka?",
+        "odgovori": {"A": "Miloš", "B": "Lazar", "C": "Karađorđe", "D": "Dušan"},
+        "tacan": "C"
+    },
+    {
+        "kategorija": "Istorija",
+        "pitanje": "U kom gradu je ubijen Franc Ferdinand?",
+        "odgovori": {"A": "Beč", "B": "Beograd", "C": "Sarajevo", "D": "Prag"},
+        "tacan": "C"
+    },
+    {
+        "kategorija": "Sport",
+        "pitanje": "Koliko krugova ima olimpijska zastava?",
+        "odgovori": {"A": "4", "B": "5", "C": "6", "D": "7"},
+        "tacan": "B"
+    },
+    {
+        "kategorija": "Sport",
+        "pitanje": "Koji teniski turnir se igra na travi?",
+        "odgovori": {"A": "Vimbldon", "B": "US Open", "C": "Rolan Garos", "D": "AUS Open"},
+        "tacan": "A"
+    },
+    {
+        "kategorija": "Sport",
+        "pitanje": "Koliko minuta traje NBA utakmica?",
+        "odgovori": {"A": "40", "B": "44", "C": "48", "D": "60"},
+        "tacan": "C"
+    },
+    {
+        "kategorija": "Sport",
+        "pitanje": "Ko je osvojio SP u fudbalu 2022. godine?",
+        "odgovori": {"A": "Francuska", "B": "Brazil", "C": "Hrvatska", "D": "Argentina"},
+        "tacan": "D"
+    },
+    {
+        "kategorija": "Sport",
+        "pitanje": "Koliko igrača ima vaterpolo tim u vodi?",
+        "odgovori": {"A": "7", "B": "6", "C": "8", "D": "11"},
+        "tacan": "A"
+    },
+    {
+        "kategorija": "Nauka",
+        "pitanje": "Koji je hemijski simbol za zlato?",
+        "odgovori": {"A": "Ag", "B": "Zn", "C": "Al", "D": "Au"},
+        "tacan": "D"
+    },
+    {
+        "kategorija": "Nauka",
+        "pitanje": "Koja je najveća planeta Sunčevog sistema?",
+        "odgovori": {"A": "Saturn", "B": "Jupiter", "C": "Neptun", "D": "Mars"},
+        "tacan": "B"
+    },
+    {
+        "kategorija": "Nauka",
+        "pitanje": "Koliko hromozoma ima ćelija čoveka?",
+        "odgovori": {"A": "42", "B": "44", "C": "46", "D": "48"},
+        "tacan": "C"
+    },
+    {
+        "kategorija": "Nauka",
+        "pitanje": "U kojoj jedinici se meri otpor?",
+        "odgovori": {"A": "Om", "B": "Volt", "C": "Amper", "D": "Vat"},
+        "tacan": "A"
+    },
+    {
+        "kategorija": "Nauka",
+        "pitanje": "Koliko kostiju ima odrastao čovek?",
+        "odgovori": {"A": "186", "B": "206", "C": "226", "D": "246"},
+        "tacan": "B"
+    },
+    {
+        "kategorija": "Muzika i film",
+        "pitanje": "Ko je režirao film Titanik iz 1997. godine?",
+        "odgovori": {"A": "Spilberg", "B": "Skorseze", "C": "Kameron", "D": "Nolan"},
+        "tacan": "C"
+    },
+    {
+        "kategorija": "Muzika i film",
+        "pitanje": "Iz kog grada su Bitlsi?",
+        "odgovori": {"A": "London", "B": "Liverpul", "C": "Mančester", "D": "Dablin"},
+        "tacan": "B"
+    },
+    {
+        "kategorija": "Muzika i film",
+        "pitanje": "Koliko žica ima violina?",
+        "odgovori": {"A": "4", "B": "5", "C": "6", "D": "8"},
+        "tacan": "A"
+    },
+    {
+        "kategorija": "Muzika i film",
+        "pitanje": "Ko je komponovao Četiri godišnja doba?",
+        "odgovori": {"A": "Mocart", "B": "Betoven", "C": "Bah", "D": "Vivaldi"},
+        "tacan": "D"
+    },
+    {
+        "kategorija": "Muzika i film",
+        "pitanje": "Ko je režirao film Podzemlje iz 1995. godine?",
+        "odgovori": {"A": "Dragojević", "B": "Pavlović", "C": "Makavejev", "D": "Kusturica"},
+        "tacan": "D"
+    },
+    {
+        "kategorija": "Računarstvo",
+        "pitanje": "Koliko bitova ima jedan bajt?",
+        "odgovori": {"A": "8", "B": "4", "C": "16", "D": "32"},
+        "tacan": "A"
+    },
+    {
+        "kategorija": "Računarstvo",
+        "pitanje": "Koji port MQTT koristi bez šifrovanja?",
+        "odgovori": {"A": "80", "B": "443", "C": "1883", "D": "8086"},
+        "tacan": "C"
+    },
+    {
+        "kategorija": "Računarstvo",
+        "pitanje": "Koliko je binarni broj 1010 dekadno?",
+        "odgovori": {"A": "8", "B": "12", "C": "20", "D": "10"},
+        "tacan": "D"
+    },
+    {
+        "kategorija": "Računarstvo",
+        "pitanje": "Koji jezik je napravio Gvido van Rosum?",
+        "odgovori": {"A": "Java", "B": "Python", "C": "C++", "D": "PHP"},
+        "tacan": "B"
+    },
+    {
+        "kategorija": "Računarstvo",
+        "pitanje": "Koliko bitova ima IPv4 adresa?",
+        "odgovori": {"A": "32", "B": "48", "C": "64", "D": "128"},
+        "tacan": "A"
+    }
+]
