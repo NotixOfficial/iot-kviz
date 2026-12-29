@@ -1,0 +1,244 @@
+{
+  "version": 1,
+  "kind": "rpi-sim-wiring",
+  "parts": [
+    {
+      "id": "LCD",
+      "kind": "lcd",
+      "x": 12,
+      "y": 34,
+      "rotation": 0,
+      "props": {
+        "address": 39
+      }
+    },
+    {
+      "id": "IR",
+      "kind": "ir",
+      "x": 2,
+      "y": 12,
+      "rotation": 0,
+      "props": {}
+    },
+    {
+      "id": "DUGME1",
+      "kind": "button",
+      "x": 9,
+      "y": 7,
+      "rotation": 0,
+      "props": {}
+    },
+    {
+      "id": "DUGME2",
+      "kind": "button",
+      "x": 14,
+      "y": 7,
+      "rotation": 0,
+      "props": {}
+    },
+    {
+      "id": "DUGME3",
+      "kind": "button",
+      "x": 19,
+      "y": 7,
+      "rotation": 0,
+      "props": {}
+    },
+    {
+      "id": "DUGME4",
+      "kind": "button",
+      "x": 25,
+      "y": 7,
+      "rotation": 0,
+      "props": {}
+    },
+    {
+      "id": "BUZZER",
+      "kind": "passive_buzzer",
+      "x": 31,
+      "y": 12,
+      "rotation": 0,
+      "props": {}
+    },
+    {
+      "id": "BRGB",
+      "kind": "rgb_led",
+      "x": 38,
+      "y": 5,
+      "rotation": 0,
+      "props": {
+        "common": "cathode"
+      }
+    },
+    {
+      "id": "R_R",
+      "kind": "resistor",
+      "x": 38,
+      "y": 7,
+      "rotation": 1,
+      "props": {
+        "ohms": 220
+      }
+    },
+    {
+      "id": "R_G",
+      "kind": "resistor",
+      "x": 40,
+      "y": 7,
+      "rotation": 1,
+      "props": {
+        "ohms": 220
+      }
+    },
+    {
+      "id": "R_B",
+      "kind": "resistor",
+      "x": 41,
+      "y": 7,
+      "rotation": 1,
+      "props": {
+        "ohms": 220
+      }
+    }
+  ],
+  "wires": [
+    {
+      "id": "gnd",
+      "a": "pin:39",
+      "b": "hole:43:17",
+      "color": "#2b2b2b"
+    },
+    {
+      "id": "lcd0",
+      "a": "pin:9",
+      "b": "leg:LCD:0",
+      "color": "#2b2b2b"
+    },
+    {
+      "id": "lcd1",
+      "a": "pin:4",
+      "b": "leg:LCD:1",
+      "color": "#e0483e"
+    },
+    {
+      "id": "lcd2",
+      "a": "pin:3",
+      "b": "leg:LCD:2",
+      "color": "#56ccf2"
+    },
+    {
+      "id": "lcd3",
+      "a": "pin:5",
+      "b": "leg:LCD:3",
+      "color": "#6fcf97"
+    },
+    {
+      "id": "ir_out",
+      "a": "pin:11",
+      "b": "hole:2:14",
+      "color": "#f2c94c"
+    },
+    {
+      "id": "ir_vcc",
+      "a": "pin:1",
+      "b": "hole:3:14",
+      "color": "#e0483e"
+    },
+    {
+      "id": "ir_gnd",
+      "a": "hole:4:14",
+      "b": "hole:4:17",
+      "color": "#2b2b2b"
+    },
+    {
+      "id": "dugme1_out",
+      "a": "pin:15",
+      "b": "hole:9:14",
+      "color": "#f2c94c"
+    },
+    {
+      "id": "dugme1_gnd",
+      "a": "hole:11:14",
+      "b": "hole:11:17",
+      "color": "#2b2b2b"
+    },
+    {
+      "id": "dugme2_out",
+      "a": "pin:16",
+      "b": "hole:14:14",
+      "color": "#f2c94c"
+    },
+    {
+      "id": "dugme2_gnd",
+      "a": "hole:16:14",
+      "b": "hole:16:17",
+      "color": "#2b2b2b"
+    },
+    {
+      "id": "dugme3_out",
+      "a": "pin:18",
+      "b": "hole:19:14",
+      "color": "#f2c94c"
+    },
+    {
+      "id": "dugme3_gnd",
+      "a": "hole:21:14",
+      "b": "hole:21:17",
+      "color": "#2b2b2b"
+    },
+    {
+      "id": "dugme4_out",
+      "a": "pin:22",
+      "b": "hole:25:14",
+      "color": "#f2c94c"
+    },
+    {
+      "id": "dugme4_gnd",
+      "a": "hole:27:14",
+      "b": "hole:27:17",
+      "color": "#2b2b2b"
+    },
+    {
+      "id": "buzzer_plus",
+      "a": "pin:12",
+      "b": "hole:31:14",
+      "color": "#f2994a"
+    },
+    {
+      "id": "buzzer_gnd",
+      "a": "hole:34:14",
+      "b": "hole:34:17",
+      "color": "#2b2b2b"
+    },
+    {
+      "id": "brgb_gnd1",
+      "a": "hole:39:7",
+      "b": "hole:39:10",
+      "color": "#2b2b2b"
+    },
+    {
+      "id": "brgb_gnd2",
+      "a": "hole:39:14",
+      "b": "hole:39:17",
+      "color": "#2b2b2b"
+    },
+    {
+      "id": "brgb_r",
+      "a": "pin:32",
+      "b": "hole:38:13",
+      "color": "#e0483e"
+    },
+    {
+      "id": "brgb_g",
+      "a": "pin:33",
+      "b": "hole:40:13",
+      "color": "#6fcf97"
+    },
+    {
+      "id": "brgb_b",
+      "a": "pin:35",
+      "b": "hole:41:13",
+      "color": "#56ccf2"
+    }
+  ]
+}

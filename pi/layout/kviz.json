@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "components": [
+    {
+      "id": "lcd",
+      "kind": "lcd",
+      "name": "LCD",
+      "bus": 1,
+      "address": 39
+    },
+    {
+      "id": "brgb",
+      "kind": "rgb",
+      "pin": 12,
+      "name": "BRGB",
+      "active_low": false,
+      "green_pin": 13,
+      "blue_pin": 19
+    },
+    {
+      "id": "buzzer",
+      "kind": "buzzer",
+      "pin": 18,
+      "name": "BUZZER",
+      "active_low": false
+    },
+    {
+      "id": "dugme1",
+      "kind": "button",
+      "pin": 22,
+      "name": "DUGME1",
+      "active_low": false
+    },
+    {
+      "id": "dugme2",
+      "kind": "button",
+      "pin": 23,
+      "name": "DUGME2",
+      "active_low": false
+    },
+    {
+      "id": "dugme3",
+      "kind": "button",
+      "pin": 24,
+      "name": "DUGME3",
+      "active_low": false
+    },
+    {
+      "id": "dugme4",
+      "kind": "button",
+      "pin": 25,
+      "name": "DUGME4",
+      "active_low": false
+    },
+    {
+      "id": "ir",
+      "kind": "ir",
+      "pin": 17,
+      "name": "IR",
+      "active_low": false
+    }
+  ]
+}
