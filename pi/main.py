@@ -12,6 +12,7 @@ from publisher import Publisher
 from questions import load_questions
 from quiz import Quiz
 from settings import load_settings
+from simulators.player import AutoPlayer
 
 
 def load_gpio(settings):
@@ -58,10 +59,12 @@ def main():
     quiz = Quiz(settings, questions, lcd, buzzer, rgb, publisher)
     ir = IRReceiver('IR', config['IR'], GPIO, publisher, quiz.answer_received)
     buttons = []
+    auto_players = []
     for number, player in enumerate(settings['players'], start=1):
         name = f'DUGME{number}'
         button = Button(name, config[name], GPIO, publisher, player, quiz.button_pressed)
         buttons.append(button)
+        auto_players.append(AutoPlayer(player, settings, quiz, button, ir))
 
     print(HELP)
     # svaka komponenta radi u svojoj niti, a daemon znaci da nit ne sprecava gasenje programa
@@ -70,12 +73,12 @@ def main():
     mqtt_thread.start()
     stop_event = threading.Event()
     threads = []
-    for component in [lcd, buzzer, rgb, ir, quiz] + buttons:
+    for component in [lcd, buzzer, rgb, ir, quiz] + buttons + auto_players:
         thread = threading.Thread(target=run_component, args=(component, stop_event), daemon=True)
         thread.start()
         threads.append(thread)
 
-    console = Console(settings, quiz, buttons, ir, lcd, buzzer, rgb)
+    console = Console(settings, quiz, buttons, ir, lcd, buzzer, rgb, auto_players)
     try:
         console.run(stop_event)
     except (KeyboardInterrupt, EOFError):

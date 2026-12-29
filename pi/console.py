@@ -11,6 +11,7 @@ Komande:
   dugme 1 2            vise dugmadi gotovo istovremeno
   ir B                 taster na daljinskom (A-D, 0-9, OK, UP...)
   tacno / netacno      igrac koji odgovara bira tacan ili pogresan odgovor
+  auto on / off        simulirani igraci (auto Ana on samo za jednog)
   rgb zelena           boje: {', '.join(COLORS)}
   buzzer signal        melodije: {', '.join(MELODIES)}
   lcd tekst | tekst    ispis na ekran, | odvaja redove
@@ -23,7 +24,7 @@ Komande:
 
 
 class Console:
-    def __init__(self, settings, quiz, buttons, ir, lcd, buzzer, rgb):
+    def __init__(self, settings, quiz, buttons, ir, lcd, buzzer, rgb, auto_players):
         self.settings = settings
         self.quiz = quiz
         self.buttons = buttons
@@ -31,6 +32,7 @@ class Console:
         self.lcd = lcd
         self.buzzer = buzzer
         self.rgb = rgb
+        self.auto_players = auto_players
 
     def run(self, stop_event):
         # radi u glavnoj niti i cita komande dok korisnik ne ukuca kraj
@@ -58,6 +60,8 @@ class Console:
             self.ir.press(args.upper())
         elif command in ('tacno', 'netacno'):
             self.answer(command == 'tacno')
+        elif command == 'auto':
+            self.set_auto(args.split())
         elif command == 'rgb' and args in COLORS:
             self.rgb.set_color(args)
         elif command == 'buzzer' and args in MELODIES:
@@ -98,6 +102,16 @@ class Console:
         if not correct:
             letter = 'A' if letter != 'A' else 'B'
         self.ir.press(letter)
+
+    def set_auto(self, args):
+        if args and args[-1] in ('on', 'off'):
+            # bez imena se menjaju svi igraci
+            name = ' '.join(args[:-1]).lower()
+            for player in self.auto_players:
+                if name in ('', player.name.lower()):
+                    player.enabled = args[-1] == 'on'
+        for player in self.auto_players:
+            print(f'  {player.name}: {"on" if player.enabled else "off"}')
 
     def set_log(self, args):
         if len(args) == 2 and args[1] in ('on', 'off'):

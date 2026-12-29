@@ -5,6 +5,8 @@
     "simulator_port": 8770,
 
     "players": ["Ana", "Marko", "Sara", "Luka"],
+    "auto_players": [],
+    "auto_knowledge": 0.7,
 
     "mqtt": {
         "host": "localhost",

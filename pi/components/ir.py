@@ -39,7 +39,7 @@ class IRReceiver:
         GPIO.setup(self.pin, GPIO.IN)
 
     def press(self, key):
-        # taster iz konzole, moze i slovo odgovora
+        # taster iz konzole ili od simuliranog igraca, moze i slovo odgovora
         for number, letter in self.keys.items():
             if key == letter:
                 key = number

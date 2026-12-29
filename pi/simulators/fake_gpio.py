@@ -1,6 +1,6 @@
 # Prazna zamena za RPi.GPIO kad je "gpio": false u settings.json.
 # Program tada radi bez rpi-sim simulatora, a dugmad i daljinski
-# koriste se iz konzole.
+# koriste se iz konzole ili ih pritiskaju simulirani igraci.
 
 import time
 

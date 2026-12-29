@@ -18,7 +18,7 @@ class Button:
         GPIO.setup(self.pin, GPIO.IN, pull_up_down=GPIO.PUD_UP)
 
     def press(self):
-        # pritisak iz konzole, obradi ga nit dugmeta
+        # pritisak iz konzole ili od simuliranog igraca, obradi ga nit dugmeta
         self.manual.set()
 
     def is_pressed(self):
